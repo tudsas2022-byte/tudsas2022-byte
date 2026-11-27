@@ -10,7 +10,7 @@
 
 <img src="assets/h-about.png" alt="01 Who I am" width="100%">
 
-I work where technology meets business. I spent seven months at **Mastercard** as a Programme Management & Software Engineering Intern, built a website and point-of-sale software for **Ela**, a restaurant client, to their specification, and for my final year project I built **SmartenUP**, a computer-vision app, on my own.
+I work where technology meets business. I spent seven months at **Mastercard** as a Programme Management & Software Engineering Intern, helped set up **Ela**, a new restaurant, from its operations to its website and POS software, and for my final year project I built **SmartenUP**, a computer-vision app, on my own.
 
 I'm a bit of an introvert: give me a late-night drive, a sky full of stars and my closest friends. I've just finished a **BSc (Hons) in Business Computing at TU Dublin**, and I'm open to roles in technology, operations and business consulting.
 
@@ -18,12 +18,16 @@ I'm a bit of an introvert: give me a late-night drive, a sky full of stars and m
 
 <table>
   <tr>
-    <td width="76" align="center"><img src="assets/nandan.png" width="52" alt="Nandan Catering logo"></td>
-    <td><b>Operations Manager</b><br>Nandan Catering Ltd, Dublin &nbsp;·&nbsp; <i>May 2026 – Jul 2026</i><br><sub>Founding team member: staff rosters, recruitment and onboarding, Health &amp; Safety, menus and product cards.</sub></td>
+    <td width="76" align="center"><img src="assets/ela.png" width="52" alt="Ela logo"></td>
+    <td><b>Restaurant Setup, Operations &amp; Software</b><br>Ela &nbsp;·&nbsp; <i>2025</i><br><sub>Set up how the restaurant runs, led design, selections and management, and built its website and POS software to the owners' specification.</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="assets/nandan.png" width="52" alt="Nandan Catering logo"></td>
+    <td><b>Operations Manager</b><br>Nandan Catering Ltd &nbsp;·&nbsp; <i>May 2026 – Jul 2026</i><br><sub>Founding team member: staff rosters, recruitment and onboarding, Health &amp; Safety, menus and product cards.</sub></td>
   </tr>
   <tr>
     <td align="center"><img src="assets/mastercard.svg" width="52" alt="Mastercard logo"></td>
-    <td><b>Programme Management &amp; Software Engineering Intern</b><br>Mastercard, Dublin &nbsp;·&nbsp; <i>Jan 2024 – Jul 2024</i><br><sub>Agile delivery with Jira, requirements and technical documentation, data prep in Alteryx, presenting to senior stakeholders.</sub></td>
+    <td><b>Programme Management &amp; Software Engineering Intern</b><br>Mastercard &nbsp;·&nbsp; <i>Jan 2024 – Jul 2024</i><br><sub>Agile delivery with Jira, requirements and technical documentation, data prep in Alteryx, presenting to senior stakeholders.</sub></td>
   </tr>
   <tr>
     <td align="center"><img src="assets/sas.png" width="52" alt="South Asian Society"></td>
@@ -31,13 +35,13 @@ I'm a bit of an introvert: give me a late-night drive, a sky full of stars and m
   </tr>
 </table>
 
-<sub>Also: Supervisor at KSG &nbsp;·&nbsp; Host &amp; Team Lead at SSP, Dublin Airport &nbsp;·&nbsp; Brand Ambassador at Fenix Promotions</sub>
+<sub>Also: Supervisor at KSG &nbsp;·&nbsp; Host &amp; Team Lead at SSP &nbsp;·&nbsp; Brand Ambassador at Fenix Promotions</sub>
 
 <img src="assets/h-work.png" alt="03 Featured work" width="100%">
 
 <table>
   <tr>
-    <td width="50%"><a href="https://tudsas2022-byte.github.io/#work"><img src="assets/card-ela.jpg" alt="Ela: restaurant website and POS software, built to the client's specification"></a></td>
+    <td width="50%"><a href="https://tudsas2022-byte.github.io/#work"><img src="assets/card-ela.jpg" alt="Ela: restaurant setup, operations, website and POS software"></a></td>
     <td width="50%"><a href="https://tudsas2022-byte.github.io/#work"><img src="assets/card-smartenup.jpg" alt="SmartenUP: computer-vision hairstyle recommender"></a></td>
   </tr>
   <tr>
