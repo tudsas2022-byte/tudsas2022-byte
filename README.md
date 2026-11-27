@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.jpg" alt="Akash Kumar: restaurant co-founder and former Mastercard intern, Dublin" width="100%">
+  <img src="assets/banner.jpg" alt="Akash Kumar: software builder and former Mastercard intern" width="100%">
 </p>
 
 <p align="center">
@@ -10,7 +10,7 @@
 
 <img src="assets/h-about.png" alt="01 Who I am" width="100%">
 
-I work where technology meets business. I co-founded **Ela**, a Kerala restaurant in Ranelagh, Dublin, and run front of house there. I spent seven months at **Mastercard** as a Programme Management & Software Engineering Intern, and for my final year project I built **SmartenUP**, a computer-vision app, on my own.
+I work where technology meets business. I spent seven months at **Mastercard** as a Programme Management & Software Engineering Intern, built a website and point-of-sale software for **Ela**, a restaurant client, to their specification, and for my final year project I built **SmartenUP**, a computer-vision app, on my own.
 
 I'm a bit of an introvert: give me a late-night drive, a sky full of stars and my closest friends. I've just finished a **BSc (Hons) in Business Computing at TU Dublin**, and I'm open to roles in technology, operations and business consulting.
 
@@ -18,11 +18,7 @@ I'm a bit of an introvert: give me a late-night drive, a sky full of stars and m
 
 <table>
   <tr>
-    <td width="76" align="center"><img src="assets/ela.png" width="52" alt="Ela logo"></td>
-    <td><b>Co-Founder, Company Secretary &amp; Front of House Manager</b><br>Ela · Kerala Mandi Ltd, Ranelagh, Dublin &nbsp;·&nbsp; <i>Apr 2025 – Present</i><br><sub>Took a family restaurant from company setup to daily operations. Reviewed ★★★★ in <a href="https://www.irishtimes.com/food/restaurants/review/2026/05/07/ela-review-a-family-run-indian-restaurant-offering-super-value-in-the-heart-of-ranelagh/">The Irish Times</a>.</sub></td>
-  </tr>
-  <tr>
-    <td align="center"><img src="assets/nandan.png" width="52" alt="Nandan Catering logo"></td>
+    <td width="76" align="center"><img src="assets/nandan.png" width="52" alt="Nandan Catering logo"></td>
     <td><b>Operations Manager</b><br>Nandan Catering Ltd, Dublin &nbsp;·&nbsp; <i>May 2026 – Jul 2026</i><br><sub>Founding team member: staff rosters, recruitment and onboarding, Health &amp; Safety, menus and product cards.</sub></td>
   </tr>
   <tr>
@@ -41,7 +37,7 @@ I'm a bit of an introvert: give me a late-night drive, a sky full of stars and m
 
 <table>
   <tr>
-    <td width="50%"><a href="https://www.irishtimes.com/food/restaurants/review/2026/05/07/ela-review-a-family-run-indian-restaurant-offering-super-value-in-the-heart-of-ranelagh/"><img src="assets/card-ela.jpg" alt="Ela, Kerala Mandi: co-founded restaurant in Ranelagh, Dublin"></a></td>
+    <td width="50%"><a href="https://tudsas2022-byte.github.io/#work"><img src="assets/card-ela.jpg" alt="Ela: restaurant website and POS software, built to the client's specification"></a></td>
     <td width="50%"><a href="https://tudsas2022-byte.github.io/#work"><img src="assets/card-smartenup.jpg" alt="SmartenUP: computer-vision hairstyle recommender"></a></td>
   </tr>
   <tr>
@@ -61,7 +57,6 @@ I'm a bit of an introvert: give me a late-night drive, a sky full of stars and m
 <table>
   <tr><td width="200"><b>Switching off</b></td><td>Late-night drives, stargazing and time with friends</td></tr>
   <tr><td><b>In my headphones</b></td><td>Anuv Jain</td></tr>
-  <tr><td><b>Go-to at Ela</b></td><td>The Nehari lamb shank</td></tr>
   <tr><td><b>Favourite getaway</b></td><td>Puerto Rico de Gran Canaria</td></tr>
   <tr><td><b>Languages</b></td><td>English · Hindi · Punjabi</td></tr>
 </table>
